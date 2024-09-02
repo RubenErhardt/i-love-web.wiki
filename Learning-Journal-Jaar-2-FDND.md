@@ -4,3 +4,5 @@
 - Hoe ga ik een goede strategie bedenken om Sveltekit goed onder de knie te krijgen? 
 - Hoe ga ik er voor zorgen dat ik het schetsprocess nauwkeurig(er) doe? 
 - Hoe ga ik een goede mentor zijn/worden voor de eerste jaars?
+
+## Hoe onarm je nieuwe tools of frameworks? 
