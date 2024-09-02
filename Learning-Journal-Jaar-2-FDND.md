@@ -9,4 +9,4 @@
 ## Wat heb ik vandaag gedaan?
 Vandaag was er een introdag, hebben gekeken naar campus. Teams zijn gemaakt en hebben een teamcanvas gemaakt. Communicatie via discord. Sveltekit is geintroduceerd. 
 
-## Huiswerk Hoe onarm je nieuwe tools of frameworks? 
+## Huiswerk Hoe omarm je nieuwe tools of frameworks? 
