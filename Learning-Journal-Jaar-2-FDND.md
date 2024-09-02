@@ -7,6 +7,8 @@
 - Hoe ga ik een goede mentor zijn/worden voor de eerste jaars?
 
 ## Wat heb ik vandaag gedaan?
-Vandaag was er een introdag, hebben gekeken naar campus. Teams zijn gemaakt en hebben een teamcanvas gemaakt. Communicatie via discord. Sveltekit is geintroduceerd. 
+Vandaag was er een introdag, hebben gekeken naar campus. Teams zijn gemaakt en hebben een teamcanvas gemaakt. Communicatie via discord. Sveltekit is geintroduceerd. Beetje gekeken hoe alles werkt. 
 
 ## Huiswerk Hoe omarm je nieuwe tools of frameworks? 
+
+https://learn.svelte.dev/tutorial/welcome-to-svelte
