@@ -18,6 +18,6 @@ Doe onderzoek naar de mogelijke oplossing, neem bronnen en inzichten op in de is
 - [Svelte getting started @ MDN](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Svelte_getting_started)
 - [Getting Started with Directus and SvelteKit @ docs.directus.io](https://docs.directus.io/blog/getting-started-directus-sveltekit.html)
 
-#03-09-2024
+# 03-09-2024
 ## Wat heb ik vandaag gedaan?
 Vandaag heb ik een call gehad in discord om 12 uur met mijn team, hier bespraken we wat onze plan van aanpak was en wat we moesten doen. Ik heb vandaag ideeen gehad en geschetst, simpele schetsen met hele minimale breakdown. Dit kan later nog concreter als we een concreet idee hebben. Verder ben ik gegaan met het begrijpen van sveltekit en de tutorial.
