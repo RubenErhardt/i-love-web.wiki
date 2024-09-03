@@ -21,3 +21,11 @@ Doe onderzoek naar de mogelijke oplossing, neem bronnen en inzichten op in de is
 # 03-09-2024
 ## Wat heb ik vandaag gedaan?
 Vandaag heb ik een call gehad in discord om 12 uur met mijn team, hier bespraken we wat onze plan van aanpak was en wat we moesten doen. Ik heb vandaag ideeen gehad en geschetst, simpele schetsen met hele minimale breakdown. Dit kan later nog concreter als we een concreet idee hebben. Verder ben ik gegaan met het begrijpen van sveltekit en de tutorial.
+
+### Voorbeelden 
+![Screenshot 2024-09-03 203408](https://github.com/user-attachments/assets/9ace5b30-6808-47c5-be70-604f18f5951a)
+![Screenshot 2024-09-03 203349](https://github.com/user-attachments/assets/c7199b64-f38b-43e4-b8c6-0415b01e7c33)
+
+
+
+
