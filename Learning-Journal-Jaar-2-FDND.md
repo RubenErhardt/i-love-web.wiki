@@ -26,6 +26,12 @@ Vandaag heb ik een call gehad in discord om 12 uur met mijn team, hier bespraken
 ![Screenshot 2024-09-03 203408](https://github.com/user-attachments/assets/9ace5b30-6808-47c5-be70-604f18f5951a)
 ![Screenshot 2024-09-03 203349](https://github.com/user-attachments/assets/c7199b64-f38b-43e4-b8c6-0415b01e7c33)
 
+# 04-09-2024
+## Wat heb ik vandaag gedaan?
+Justus heeft een lange talk gehad over sveltekit. Verschil tussen sveltekit en svelte. 
+Geen client side rendering, form enhanced = true 
 
+Hoe maak ik een skeleton project sveltekit?
+Hoe connect ik nu verschillende mapjes met routes, dus bijvoorbeeld de home page naar contact page en van contact page naar home page
 
 
