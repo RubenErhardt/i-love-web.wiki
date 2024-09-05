@@ -35,5 +35,8 @@ Hoe maak ik een skeleton project sveltekit?
 Hoe connect ik nu verschillende mapjes met routes, dus bijvoorbeeld de home page naar contact page en van contact page naar home page?
 
 # 05-09-2024
-Ik ben begonnen met het oefenen in sveltekit met de squadpage, het was even puzzelen maar ben er soort van uitgekomen. Ook ben ik verder met de tutorial gegaan van sveltekit. Ik merk wel dat je echt heel snel een website kan opbouwen en veel gemakkelijker dan al die routes de hele tijd doen
+Ik ben begonnen met het oefenen in sveltekit met de squadpage, het was even puzzelen maar ben er soort van uitgekomen. Ook ben ik verder met de tutorial gegaan van sveltekit. Ik merk wel dat je echt heel snel een website kan opbouwen en veel gemakkelijker dan al die routes de hele tijd doen. 
+
+https://github.com/user-attachments/assets/0b2ac413-4870-49f3-b51a-350fc80b3071
+
 
