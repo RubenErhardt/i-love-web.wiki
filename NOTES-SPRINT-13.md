@@ -66,10 +66,62 @@ Ik heb geleerd hoe ik data ophaal uit de database en die in sveltekit zet. Ook b
 
 https://github.com/user-attachments/assets/0b2ac413-4870-49f3-b51a-350fc80b3071
 
-# 06-06-2024 
+# 06-09-2024 
 Vandaag op school moesten we de profilecards van de eerstejaars reviewen en feedback geven. Sommige waren echt al super ver, en dat verbaasde me. I better step up my game. Dit was een eerste soort taste van hoe mentoren gaat worden aan de eerste jaars. Ik vind dit wel spannend maar aan de andere kant lijkt het me ook wel weer leuk. Ik ben benieuwd. Vervolgens heb ik dit ook gedaan met de projecten van de tweede jaars.
 
-# 09-06-2024 
+# 09-09-2024 
 Er was een figma workshop. met cmd+g kun je elementen groeperen
 met cmd+o maak je een cirkel
 Ik vind figma ingewikkeld. Ik doe het beter uit mijn hoofd, of gewoon trial and error. Tekenen vind ik ook beter. Figma is niet echt iets voor mij. 
+
+# 10-09-2024 
+Ik ben begonnen met het opzetten van mijn profile card. Sveltekit install + eerste HTML, CSS, JS
+
+# 11-09-2024
+Ik ben doorgegaan met het maken van mijn profile card. 
+Tijdens de [demo](https://github.com/joostf/squadpage-sveltekit/tree/main) van de workshop heeft Justus laten zien hoe je met CSS en JS je visitekaarte of squadpage kan opleuken. Bijvoorbeeld met scroll-driven animations in CSS, of met animations in Javascript. 
+Tot slot heb ik geleerd hoe je je website live kan zetten met Vercel:
+
+- Voeg een nieuw project toe
+- Connect met je Git provider (GitHub in mijn geval)
+- Kies de juiste GitHub repository
+- Vercel start automatisch met het deployen van je project!
+Vecel is relaxed om een website live te zetten. Beter dan die andere. 
+
+## 12-09-2024
+Ik heb een projectboard gestart van de profile card, en die gekoppeld aan issues. 
+
+## 13-09-2024
+Code/Design review feedback krijgen op de code en design van je squadpage. Hier kwamen we achter dat we niet goed bezig waren. Er moest wat gaan veranderen. Er zijn afspraken gemaakt die niet zijn nagekomen. We hebben met elkaar nieuwe afspraken gemaakt. 
+
+Dit gaat over issues waar we in moeten werken tegenwoordig: 
+- Te lange issues maakt niet uit
+- specifiekere issues
+- Zorg ervoor dat mensen buiten je team het ook zouden begrijpen
+- Alles wat over die taak gaat moet erbij staan
+
+Ook zijn krijn dat ik naar de :has en focus moest kijken want ik had alleen een hover. 
+
+# 16-09-2024
+Workshop prioriteren waarin je user stories schrijft, keuzes maakt, en prioriteert met MoSCoW, inloop 13:00, start 13:30. (Justus)
+Deze workshop was handig. Ons groepje kwam tot nieuwe inzichten, vooral met de poker. Die ga ik erin houden. Verder zijn we met het groepje begonnen aan een hele uitgebreide projectboard gekoppeld aan de issues. Dit hadden wij nog niet gedaan en was hoog nodig. Daarna zijn we taken gaan verdelen en hebben zijn we aan de slag gegaan. 
+
+# 17-09-2024
+Begonnen aan digital garden, verder gegaan met profile card en squadpage. 
+
+# 18-09-2024
+Wrap-up, over code conventies, plannen en taakverdelen, wat kun je nog afmaken voor de expo van vrijdag? en hoe bereid je de retrospect voor. 
+Hoe lever je een project op?
+Refactored Code: gestructureerde code (conventies), semantiek, geen commented code, geen console.log(), goede tabs.
+ 
+Readme.md: Kenmerken, live link, screenshot(s?), Instructies (uitleg over het gebruik), Installatiehandleiding, CMS Uitleg, Huisstijl (of waar die te vinden is), bijdragen? (hints voor volgene dev-teams), gebruikte bronnen, badges met gebruikte technologie,
+ 
+Live zetten: Github pages, Vercel, Netlify, onrender
+
+We zijn verschillende stukken gaan samenvoegen, verwijderen dmv pullrequest. 
+
+# 19-09-2024
+Vandaag ben ik alles gaan afronden. Ik heb mijn profile card afgemaakt en de issues die het belangrijkst waren MUST HAVE afgerond. Projectboard netjes gemaakt. Read.me toegevoegd met alle benodigdheden. In het engels, dit vind/vond ik cleaner eruitzien. Ik ga voortaan engels doen. Ook heb ik een read.me bij mijn profiel gemaakt. Er ging vandaag een switch om dat het echt proffesioneler moest als ik hier betaald voor wil krijgen. Justus had een berekening een tijdje geleden gemaakt hoeveel we kosten qua uren. Als dat maar ongeveer erop lijkt moet het beter strakker en netter. Ik ben een beetje doorgaan werken aan digital garden en squadpage afgemaakt en geholpen waar nodig zodat we ready zijn voor morgen. 
+ 
+ 
+
