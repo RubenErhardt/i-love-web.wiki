@@ -1,1 +1,1 @@
-.
+Welkom bij mijn Learning Journal van Jaar 2 FDND. Hier zal ik mijn notes en leervragen neerzetten, en die later, hopelijk automatisch, kunnen plaatsen in mijn digital garden. https://digitalgardening.vercel.app/
