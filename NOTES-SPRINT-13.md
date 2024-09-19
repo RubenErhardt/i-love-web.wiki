@@ -62,5 +62,14 @@ Voor een uitgebreide tutorial om ook met Directus te werken klik [hier](https://
 
 # 05-09-2024
 Ik ben begonnen met het oefenen in sveltekit met de squadpage, het was even puzzelen maar ben er soort van uitgekomen. Ook ben ik verder met de tutorial gegaan van sveltekit. Ik merk wel dat je echt heel snel een website kan opbouwen en veel gemakkelijker dan al die routes de hele tijd doen. 
+Ik heb geleerd hoe ik data ophaal uit de database en die in sveltekit zet. Ook ben ik sveltekit meer gaan snappen en hoe handig het is / gaat zijn
 
 https://github.com/user-attachments/assets/0b2ac413-4870-49f3-b51a-350fc80b3071
+
+# 06-06-2024 
+Vandaag op school moesten we de profilecards van de eerstejaars reviewen en feedback geven. Sommige waren echt al super ver, en dat verbaasde me. I better step up my game. Dit was een eerste soort taste van hoe mentoren gaat worden aan de eerste jaars. Ik vind dit wel spannend maar aan de andere kant lijkt het me ook wel weer leuk. Ik ben benieuwd. Vervolgens heb ik dit ook gedaan met de projecten van de tweede jaars.
+
+# 09-06-2024 
+Er was een figma workshop. met cmd+g kun je elementen groeperen
+met cmd+o maak je een cirkel
+Ik vind figma ingewikkeld. Ik doe het beter uit mijn hoofd, of gewoon trial and error. Tekenen vind ik ook beter. Figma is niet echt iets voor mij. 
