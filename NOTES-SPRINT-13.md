@@ -126,17 +126,6 @@ Vandaag ben ik alles gaan afronden. Ik heb mijn profile card afgemaakt en de iss
 ## 16-09-2024
 [Projectboard](https://github.com/users/Khdulkadir/projects/7/views/1)
 
-Uitleg over epics, stories, user stories en taken
-Tijdens de workshop hebben we uitleg gekregen over hoe epics, stories, user stories en taken werken.
-
-Epics:  grote overkoepelende functies of doelen binnen een project.
-Stories: onderdeel van een epic, wat een specifieke gebruikersfunctionaliteit beschrijft.
-User stories: beschrijven vanuit het perspectief van de gebruiker wat ze willen bereiken.
-Taken: kleinere doelen die nodig zijn om een user story te voltooien.
-Scherm­afbeelding 2024-09-20 om 08 07 41
-Workshop: toevoegen aan het projectboard
-We kregen een workshop waarin we leerden hoe we deze dingen konden toevoegen aan ons projectboard. Dit zorgde voor een betere structuur en zichtbaarheid van ons werk. (Zie bovenstaande link)
-
 Categoriseren met MoSCoW
 Daarna hebben we onze taken gecategoriseerd met de MoSCoW methode:
 
@@ -145,8 +134,16 @@ Should-haves: belangrijk, maar niet cruciaal.
 Could-haves: optioneel, als er tijd over is.
 Won’t-haves: dingen die we voorlopig niet gaan doen.
 Scherm­afbeelding 2024-09-20 om 08 06 55
+
+<img width="1280" alt="369281501-9736a137-30c9-4da6-be00-c51077faa0ad" src="https://github.com/user-attachments/assets/88fa8c5f-7c4e-46fd-837c-370f3979f447">
+
 Planning poker
 Tot slot hebben we planning poker gespeeld om de prioriteiten van taken vast te stellen. Dit heeft ons geholpen om taken eerlijk en duidelijk te verdelen over de groep.
  
- 
+<img width="776" alt="369281529-35a84bf0-a9fd-4fae-aa03-bf639783bfdb" src="https://github.com/user-attachments/assets/6c5ba017-1ac0-4623-9545-e00838a2e25a">
+
+![Screenshot 2024-09-20 154121](https://github.com/user-attachments/assets/58ee0422-a4e9-42f9-ba65-3f9f9fae0845)
+
+
+
 
