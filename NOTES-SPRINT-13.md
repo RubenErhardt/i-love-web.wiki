@@ -122,6 +122,31 @@ We zijn verschillende stukken gaan samenvoegen, verwijderen dmv pullrequest.
 
 # 19-09-2024
 Vandaag ben ik alles gaan afronden. Ik heb mijn profile card afgemaakt en de issues die het belangrijkst waren MUST HAVE afgerond. Projectboard netjes gemaakt. Read.me toegevoegd met alle benodigdheden. In het engels, dit vind/vond ik cleaner eruitzien. Ik ga voortaan engels doen. Ook heb ik een read.me bij mijn profiel gemaakt. Er ging vandaag een switch om dat het echt proffesioneler moest als ik hier betaald voor wil krijgen. Justus had een berekening een tijdje geleden gemaakt hoeveel we kosten qua uren. Als dat maar ongeveer erop lijkt moet het beter strakker en netter. Ik ben een beetje doorgaan werken aan digital garden en squadpage afgemaakt en geholpen waar nodig zodat we ready zijn voor morgen. 
+
+## 16-09-2024
+[Projectboard](https://github.com/users/Khdulkadir/projects/7/views/1)
+
+Uitleg over epics, stories, user stories en taken
+Tijdens de workshop hebben we uitleg gekregen over hoe epics, stories, user stories en taken werken.
+
+Epics:  grote overkoepelende functies of doelen binnen een project.
+Stories: onderdeel van een epic, wat een specifieke gebruikersfunctionaliteit beschrijft.
+User stories: beschrijven vanuit het perspectief van de gebruiker wat ze willen bereiken.
+Taken: kleinere doelen die nodig zijn om een user story te voltooien.
+Scherm­afbeelding 2024-09-20 om 08 07 41
+Workshop: toevoegen aan het projectboard
+We kregen een workshop waarin we leerden hoe we deze dingen konden toevoegen aan ons projectboard. Dit zorgde voor een betere structuur en zichtbaarheid van ons werk. (Zie bovenstaande link)
+
+Categoriseren met MoSCoW
+Daarna hebben we onze taken gecategoriseerd met de MoSCoW methode:
+
+Must-haves: noodzakelijk.
+Should-haves: belangrijk, maar niet cruciaal.
+Could-haves: optioneel, als er tijd over is.
+Won’t-haves: dingen die we voorlopig niet gaan doen.
+Scherm­afbeelding 2024-09-20 om 08 06 55
+Planning poker
+Tot slot hebben we planning poker gespeeld om de prioriteiten van taken vast te stellen. Dit heeft ons geholpen om taken eerlijk en duidelijk te verdelen over de groep.
  
  
 
