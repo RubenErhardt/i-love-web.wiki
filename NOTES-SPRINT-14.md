@@ -6,3 +6,4 @@ Briefing/Debriefing gehad, projectboard verder ingeplanned. Poker planning + MoS
 
 ## 25/09
 Studenten geholpen schetstechnieken en vragen over de opdracht. 
+Scroll driven animations idee Sasha https://tympanus.net/codrops/2024/01/17/a-practical-introduction-to-scroll-driven-animations-with-css-scroll-and-view/
